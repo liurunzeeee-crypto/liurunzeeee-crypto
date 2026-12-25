@@ -1,45 +1,45 @@
-# 你好，我是 Simon Liu 👋
+# Hi, I'm Simon Liu 👋
 
-高三学生，大学还没入学。代码能力还比较弱，正在一步步学；平时会用 AI 工具把自己的小想法做成能跑起来、能用的东西，也希望向社区里的前辈们学习。
+High school senior, not yet in university. My coding skills are still weak and I'm learning step by step. I use AI tools to turn small ideas of mine into things that actually run and work — and I hope to learn from experienced people in the community.
 
 [![Email](https://img.shields.io/badge/Email-liurunzeeee%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:liurunzeeee@gmail.com)
 
 ---
 
-## 如实说明
+## Honest note
 
-- **想法来自我**：所有项目的点子、需求与验收标准都由我个人提出。
-- **代码由 AI 编写**：AI 负责写代码、写文档和测试，以及后续的修改与维护。
-- **我负责实测与反馈**：每个版本由我实际使用、发现问题并反馈给 AI，再继续迭代。
-- 代码层面基本由 AI 完成，我还在学习过程中。项目里如果有写得不合理的地方，欢迎直接指正。
-
----
-
-## 我在做什么
-
-### [QuizForge · 题目检测生成器](https://github.com/liurunzeeee-crypto/quizforge)
-
-把 Word / 文字版 PDF 题库变成**可离线分发的单文件自测网页**：导入题库 → 自动识别题目、选项与答案 → 在浏览器里校对 → 生成一个独立 HTML，双击就能做题。全程在浏览器本地完成，不上传、不注册、不依赖网络。
-
-- **在线试用**：[liurunzeeee-crypto.github.io/quizforge](https://liurunzeeee-crypto.github.io/quizforge/)
-- **技术栈**：原生 JavaScript · 单文件 HTML
-- **状态**：持续维护中
-
-### [devcheckup · 开发环境体检](https://github.com/liurunzeeee-crypto/devcheckup)
-
-只读、零第三方依赖的离线环境体检工具：一次生成 HTML / Markdown / JSON 三份脱敏报告，告诉你离「能写网页 / 能写 Python / 能 AI 辅助编程」还差什么，也能把报告直接交给 AI 助手给安装建议。
-
-- **技术栈**：Python 标准库 · Windows 离线包
-- **状态**：已归档，不再维护（代码保留，可自由 fork）
+- **The ideas are mine**: every project's idea, requirements, and acceptance criteria come from me.
+- **The code is written by AI**: AI writes the code, docs, and tests, and handles follow-up fixes and maintenance.
+- **I test and give feedback**: I actually use each version, find problems, report them back to the AI, and iterate.
+- I don't write the code myself yet — I'm still learning. If something in the projects is poorly written, corrections are welcome.
 
 ---
 
-## 关注的方向
+## What I'm working on
 
-`离线优先` · `零依赖` · `单文件交付` · `隐私友好` · `AI 辅助开发`
+### [QuizForge · Quiz Generator](https://github.com/liurunzeeee-crypto/quizforge)
+
+Turns Word / text-based PDF question banks into an **offline, single-file self-test web page**: import a bank → auto-detect questions, options, and answers → proofread in the browser → generate one standalone HTML that opens with a double-click. Everything runs locally in the browser — no uploads, no sign-up, no network.
+
+- **Try it online**: [liurunzeeee-crypto.github.io/quizforge](https://liurunzeeee-crypto.github.io/quizforge/)
+- **Tech**: vanilla JavaScript · single-file HTML
+- **Status**: actively maintained
+
+### [devcheckup · Developer Environment Checkup](https://github.com/liurunzeeee-crypto/devcheckup)
+
+A read-only, zero-dependency offline checkup tool: generates three redacted reports (HTML / Markdown / JSON) showing what is still missing for web development / Python / AI-assisted coding, and can be handed straight to an AI assistant for setup advice.
+
+- **Tech**: Python standard library · Windows offline bundle
+- **Status**: archived, no longer maintained (code kept, free to fork)
 
 ---
 
-## 联系我
+## What I care about
 
-- Email：[liurunzeeee@gmail.com](mailto:liurunzeeee@gmail.com)
+`offline-first` · `zero-dependency` · `single-file delivery` · `privacy-friendly` · `AI-assisted development`
+
+---
+
+## Contact
+
+- Email: [liurunzeeee@gmail.com](mailto:liurunzeeee@gmail.com)
